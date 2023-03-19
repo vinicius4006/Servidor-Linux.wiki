@@ -37,6 +37,29 @@ E pronto, você terá acesso remoto ao seu servidor, agora que o SSH está funci
 
 # Apache2
 
+Agora vamos instalar o Apache2, pelo Apache2 que vai acontecer todo o gerenciamento de rota.
+
+> `apt install apache2 apache2-doc`
+
+Depois de instalado, ele começa o serviço automaticamente, para saber se está funcionando:
+
+> `service apache2 status`
+
+Se estiver tudo certo, irá aparecer algo semelhante a isso:
+
+<img src="https://i.ibb.co/T0w4HKT/apache2.png" width="600">
+
+Coloque o IP da máquina virtual no seu navegador, então verá uma página do Ubuntu Server se estiver tudo funcionando.
+
+<img src="https://i.ibb.co/Z6YtBgH/web-apache2.png" width="600">
+
+
+
+
+
+
+
+
 
 
 
