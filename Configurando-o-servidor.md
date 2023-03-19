@@ -21,7 +21,7 @@ Para verificar se está funcionando, temos que saber o IP da máquina virtual. C
 
 Geralmente a primeira aparição do IP é nosso IP de fato, decore ou anote.
 
-
+<img src="https://i.ibb.co/k5ggwbt/ip.png" width="600">
 
 No terminal do windows:
 
