@@ -19,7 +19,25 @@ Para verificar se está funcionando, temos que saber o IP da máquina virtual. C
 
 > `ifconfig -a`
 
-https://i.ibb.co/k5ggwbt/ip.png
+Geralmente a primeira aparição do IP é nosso IP de fato, decore ou anote.
+
+
+
+No terminal do windows:
+
+> `ssh usuario@ip_maquina_virtual -p numero_porta`
+
+<img src="https://i.ibb.co/RBs6nDq/ssh-senha.png" width="600">
+
+Uma senha será pedida, digite a sua senha e veja a mágica acontecer:
+
+<img src="https://i.ibb.co/kQyPzsV/ssh-server-2.png" width="600">
+
+E pronto, você terá acesso remoto ao seu servidor, agora que o SSH está funcionando vamos prosseguir!
+
+
+
+
 
 
 
