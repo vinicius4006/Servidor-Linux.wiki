@@ -71,6 +71,8 @@ Se aparecer algo semelhante com a imagem abaixo, então está instalado e funcio
 
 <img src="https://i.ibb.co/XL10qJd/php-mariadb-version.png" width="600">
 
+Agora vamos configurar nosso servidor ->
+
 
 
 
