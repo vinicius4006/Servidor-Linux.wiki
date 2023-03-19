@@ -11,7 +11,7 @@ Fazer com que minha máquina virtual se torne um `Servidor Web`
 
 >  Antes de prosseguir com a etapa abaixo, vá em _configurações_ da máquina virtual e clique na opção _Rede_ e mude `NAT` para `Modo Bridge` e em avançado marque `Permitir Tudo`.
 4. Provavelmente você estará na tela abaixo, selecione sua linguagem
-<img src="https://ubuntucommunity.s3.dualstack.us-east-2.amazonaws.com/original/2X/9/92bda8a0ed1ed1ac3137015191ee81e69c38ff3d.png" width="600">
+<img src="https://i.ibb.co/bWFYmbC/1.png" width="600">
 
 
 
