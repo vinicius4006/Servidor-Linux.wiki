@@ -6,8 +6,6 @@ A tão famosa VPN...
 <img src="https://media.tenor.com/IAYe7Kips4kAAAAC/homer-simpson-vpn.gif" >
 </p>
 
-# VPN
-
 ## Parecido com o IPSec
 
 Não é algo de outro mundo, é até simples de entender, a VPN parece com a nossa IPSec que configuramos, se trata de um túnel dentro de um caminho normal de tráfego pela internet. Mas tem suas diferenças.
