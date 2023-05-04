@@ -2,7 +2,11 @@
 
 A tão famosa VPN...
 
-![vpn](https://media.tenor.com/IAYe7Kips4kAAAAC/homer-simpson-vpn.gif)# VPN
+<p align="center">
+![vpn](https://media.tenor.com/IAYe7Kips4kAAAAC/homer-simpson-vpn.gif)
+</p>
+
+# VPN
 
 ## Parecido com o IPSec
 
