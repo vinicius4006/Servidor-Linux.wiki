@@ -41,7 +41,20 @@ Feito isso execute o arquivo:
 
 ![Parte-1](https://user-images.githubusercontent.com/28130158/236307539-70c151d9-35e4-4b8c-b788-68fe5f2a085d.gif)
 
+* No primeiro momento estamos configurando qual **IP** o **OpenVPN** deve escutar
+* No segundo momento como o IP ficará de maneira pública
+* No terceiro momento ele pergunta se queremos ativar o suporte para **IPV6**
+* No quarto momento ele nos pergunta qual porta queremos que o VPN escute também
+* No quinto momento qual protocolo usar, **UDP** ou **TCP**
+* No sexto momento sobre o DNS
+* No sétimo momento se queremos usar **compression**
+
+> ⚠️ Perceba que já está padrão, não precisamos alterar muita coisa, só clicar `ENTER`.
+
 ![parte 2 vpn](https://user-images.githubusercontent.com/28130158/236308767-d2aa550d-07a9-4f10-ada8-ade686bc3145.gif)
+
+* No oitavo momento se queremos customizar a criptografia ou deixar padrão
+* No nono momento ele nos avisa que já tem tudo que precisa e que vai instalar o **OpenVPN**
 
 ![Parte-3](https://user-images.githubusercontent.com/28130158/236308812-e55a833c-40ab-4313-96e8-994aa9adbffa.gif)
 
