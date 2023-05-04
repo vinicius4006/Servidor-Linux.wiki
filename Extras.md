@@ -3,7 +3,7 @@
 A tão famosa VPN...
 
 <p align="center">
-![vpn](https://media.tenor.com/IAYe7Kips4kAAAAC/homer-simpson-vpn.gif)
+<img src="https://media.tenor.com/IAYe7Kips4kAAAAC/homer-simpson-vpn.gif" >
 </p>
 
 # VPN
