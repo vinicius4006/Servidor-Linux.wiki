@@ -80,6 +80,9 @@ Verificando o funcionamento:
 
 ![vpn funfando](https://user-images.githubusercontent.com/28130158/236313355-5c85b53c-e3f4-4faa-a677-6ce02e07ba49.gif)
 
+> ⚠️  Sempre busque resolver os problemas, aqui é uma forma delas, caso não lhe satisfaça seja curioso e vá atrás.
+
+
 
 # Webmin
 
