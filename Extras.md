@@ -58,6 +58,10 @@ Feito isso execute o arquivo:
 
 ![Parte-3](https://user-images.githubusercontent.com/28130158/236308812-e55a833c-40ab-4313-96e8-994aa9adbffa.gif)
 
+* No décimo momento ele pede o nome do nosso cliente
+* no décimo primeiro momento ele nos pergunta se queremos que o arquivo de configuração no qual colocamos os parâmetros acima tenha senha.
+* No décimo segundo momento ele finaliza e nos indica o caminho que está a *VPN* que configuramos `/home/vinicius/vpnrobin.ovpn`
+
 # Webmin
 
 # Glossário
