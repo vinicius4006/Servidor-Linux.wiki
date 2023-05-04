@@ -1,5 +1,0 @@
-# Introdução
-
-# Instalação
-
-# Configuração
