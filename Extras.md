@@ -62,6 +62,25 @@ Feito isso execute o arquivo:
 * no décimo primeiro momento ele nos pergunta se queremos que o arquivo de configuração no qual colocamos os parâmetros acima tenha senha.
 * No décimo segundo momento ele finaliza e nos indica o caminho que está a *VPN* que configuramos `/home/vinicius/vpnrobin.ovpn`
 
+Agora que configuramos vamos testá-lo.
+
+### Linux
+
+É muito mais fácil ativar no linux do que no windows um exemplo disso está aqui:
+
+![conf vpn](https://user-images.githubusercontent.com/28130158/236313255-093a0216-9f13-4b93-8827-b8fd3de85d88.gif)
+
+### Windows
+
+> ✔️ Fica o desafio!!!
+
+### Wireshark
+
+Verificando o funcionamento:
+
+![vpn funfando](https://user-images.githubusercontent.com/28130158/236313355-5c85b53c-e3f4-4faa-a677-6ce02e07ba49.gif)
+
+
 # Webmin
 
 # Glossário
