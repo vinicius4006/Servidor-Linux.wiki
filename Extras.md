@@ -135,4 +135,38 @@ Isso mesmo meu jovem, você irá encontrar todos os seus serviços.
 
 # Glossário
 
+* Kernel: O núcleo do sistema operacional Linux. É o componente principal que fornece serviços de sistema e gerencia recursos de hardware.
+* Distribuição: Uma versão do Linux que inclui um kernel e um conjunto de aplicativos e utilitários de sistema. Existem várias distribuições populares, como Ubuntu, Debian, Fedora, CentOS, entre outras.
+* Bash: Um shell de linha de comando padrão do Linux, usado para executar comandos e scripts.
+
+* Terminal: Uma interface de linha de comando para interagir com o sistema operacional, digitar comandos e executar aplicativos.
+
+* Sudo: Um comando usado para executar comandos com privilégios de superusuário (root) no Linux. Isso é necessário para realizar tarefas administrativas, como instalar pacotes de software ou modificar arquivos do sistema.
+
+* Pacote: Um arquivo contendo um conjunto de arquivos relacionados a um determinado aplicativo ou serviço. Os pacotes são usados para instalar, atualizar ou remover software no Linux.
+
+* Repositório: Um servidor que contém uma coleção de pacotes de software prontos para serem instalados ou atualizados em um sistema Linux.
+
+* Serviço: Um programa ou processo em execução no sistema que fornece um determinado recurso ou funcionalidade.
+
+* Daemon: Um serviço que é executado em segundo plano no sistema, geralmente sem interação do usuário.
+
+* Arquivo de configuração: Um arquivo que contém parâmetros de configuração para um determinado aplicativo ou serviço.
+
+* Diretório: Um local no sistema de arquivos usado para armazenar arquivos relacionados ou para agrupar arquivos em uma determinada hierarquia.
+
+* Permissões de arquivo: Atributos que controlam quem pode ler, gravar e executar arquivos no sistema de arquivos do Linux.
+
+* SSH: Protocolo de rede usado para conexões seguras e criptografadas em um terminal remoto.
+
+* FTP: Protocolo de rede usado para transferir arquivos entre computadores em uma rede.
+
+* Firewall: Um conjunto de regras de rede que controla o tráfego de entrada e saída em um sistema, protegendo-o contra ataques.
+
+* LAMP: Acrônimo para Linux, Apache, MySQL e PHP, uma configuração comum de servidor web usado para executar aplicativos e serviços da web.
+
+* RAID: Redundant Array of Independent Disks, um método de armazenamento de dados que usa múltiplos discos rígidos para aumentar a capacidade de armazenamento e melhorar a tolerância a falhas.
+
+* Bash script: Um arquivo contendo uma série de comandos Bash que podem ser executados como um programa.
+
 # Comandos
