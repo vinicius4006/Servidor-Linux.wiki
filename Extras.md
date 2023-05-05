@@ -96,11 +96,11 @@ Isso mesmo que você leu, é uma poderosa ferramenta para gerenciar os nossos se
 
 ## Instalação
 
-Para instalar é preciso estar no modo `root`:
+Para baixar é preciso estar no modo `root`:
 
 > `sudo su`
 
-Depois entrar coloque no terminal:
+Depois de entrar no modo `root` coloque no terminal:
 
 > `curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
 sh setup-repos.sh`
@@ -108,6 +108,13 @@ sh setup-repos.sh`
 E veja o processo acontecer.
 
 ![webmin](https://user-images.githubusercontent.com/28130158/236547043-1cb4fb81-3551-4060-9ddd-c6eac5fb4b69.gif)
+
+Feito isso note que ele irá nos avisar para instalar o **Webmin**, então vamos instalá-lo:
+
+> `sudo apt-get install webmin`
+
+![webmin install novo](https://user-images.githubusercontent.com/28130158/236549288-ebf858ee-51f4-4953-a93a-f8ff91b824ea.gif)
+
 
 
 
