@@ -86,6 +86,33 @@ Verificando o funcionamento:
 
 # Webmin
 
+<p align="center">
+<img src="https://media.licdn.com/dms/image/C4E12AQFNtJ_d83W9jw/article-cover_image-shrink_423_752/0/1568826745266?e=1688601600&v=beta&t=JAOvHe8hClrtmrg4yvvIWw3TCAgaaA2AY9348W5eIxA" >
+</p>
+
+## Poderosa ferramenta
+
+Isso mesmo que você leu, é uma poderosa ferramenta para gerenciar os nossos serviços, com ele conseguimos tornar o monitoramento mais suave e claro conseguir manipular.
+
+## Instalação
+
+Para instalar é preciso estar no modo `root`:
+
+> `sudo su`
+
+Depois entrar coloque no terminal:
+
+> `curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+sh setup-repos.sh`
+
+E veja o processo acontecer.
+
+![webmin](https://user-images.githubusercontent.com/28130158/236547043-1cb4fb81-3551-4060-9ddd-c6eac5fb4b69.gif)
+
+
+
+
+
 # Glossário
 
 # Comandos
