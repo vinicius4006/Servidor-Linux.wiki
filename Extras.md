@@ -170,3 +170,26 @@ Isso mesmo meu jovem, você irá encontrar todos os seus serviços.
 * Bash script: Um arquivo contendo uma série de comandos Bash que podem ser executados como um programa.
 
 # Comandos
+
+* ls: lista os arquivos e diretórios do diretório atual.
+* cd: muda para um diretório diferente.
+* pwd: exibe o diretório atual em que você está.
+* mkdir: cria um novo diretório.
+* touch: cria um novo arquivo vazio ou atualiza a data de modificação de um arquivo existente.
+* cp: copia arquivos ou diretórios.
+* mv: move arquivos ou diretórios.
+* rm: exclui arquivos ou diretórios.
+* cat: exibe o conteúdo de um arquivo na saída padrão.
+* less: exibe o conteúdo de um arquivo de forma paginada.
+* grep: pesquisa um arquivo para encontrar linhas que correspondam a um padrão específico.
+* chmod: altera as permissões de acesso de um arquivo ou diretório.
+* chown: altera o proprietário e/ou grupo de um arquivo ou diretório.
+* ps: exibe os processos em execução no sistema.
+* top: exibe os processos em execução em tempo real.
+* kill: envia um sinal para um processo para encerrá-lo.
+* su: muda para o usuário root ou outro usuário.
+* sudo: executa um comando como o usuário root ou outro usuário com privilégios elevados.
+* ifconfig: exibe informações sobre a configuração de rede.
+* ping: verifica se um endereço IP está acessível.
+* ssh: inicia uma sessão remota segura em um servidor.
+* scp: copia arquivos entre hosts remotos de forma segura.
