@@ -135,6 +135,10 @@ Isso mesmo meu jovem, você irá encontrar todos os seus serviços.
 
 # Glossário
 
+<p align="center">
+<img src="https://www.criarmeme.com.br/meme/meme-46756-Um-dicionario-cairia-bem.jpg" >
+</p>
+
 * Kernel: O núcleo do sistema operacional Linux. É o componente principal que fornece serviços de sistema e gerencia recursos de hardware.
 * Distribuição: Uma versão do Linux que inclui um kernel e um conjunto de aplicativos e utilitários de sistema. Existem várias distribuições populares, como Ubuntu, Debian, Fedora, CentOS, entre outras.
 * Bash: Um shell de linha de comando padrão do Linux, usado para executar comandos e scripts.
