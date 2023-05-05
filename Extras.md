@@ -94,7 +94,7 @@ Verificando o funcionamento:
 
 Isso mesmo que você leu, é uma poderosa ferramenta para gerenciar os nossos serviços, com ele conseguimos tornar o monitoramento mais suave e claro conseguir manipular.
 
-## Instalação
+## Baixando
 
 Para baixar é preciso estar no modo `root`:
 
@@ -109,16 +109,29 @@ E veja o processo acontecer.
 
 ![webmin](https://user-images.githubusercontent.com/28130158/236547043-1cb4fb81-3551-4060-9ddd-c6eac5fb4b69.gif)
 
+## Instalando
+
 Feito isso note que ele irá nos avisar para instalar o **Webmin**, então vamos instalá-lo:
 
 > `sudo apt-get install webmin`
 
 ![webmin install novo](https://user-images.githubusercontent.com/28130158/236549288-ebf858ee-51f4-4953-a93a-f8ff91b824ea.gif)
 
+## Verificando
 
+É muito simples verificar o seu **Webmin**, basta colocar o IP da máquina virtual, no qual onde foi instalado o **Webmin** com a porta 10000 que é sua porta por padrão, no meu caso ficou assim:
 
+> `https://192.168.2.100:10000`
 
+![tela webmin](https://user-images.githubusercontent.com/28130158/236550045-9c80f04a-14c7-4b15-9f6a-2999cec0fe76.png)
 
+> O usuário e senha é mesmo do seu servidor.
+
+Entrando verá:
+
+![servers webmin](https://user-images.githubusercontent.com/28130158/236550138-370f4d47-2755-4888-b699-5dbf08a4cbd8.png)
+
+Isso mesmo meu jovem, você irá encontrar todos os seus serviços.
 
 # Glossário
 
